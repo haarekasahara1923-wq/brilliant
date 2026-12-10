@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #061c14;
+  --bg-charcoal: #0c291e;
+  --accent-gold: #f97316;
+  --accent-gold-light: #fb923c;
+  --accent-green: #16a34a;
+  --accent-green-light: #4ade80;
+  --text-offwhite: #f4faf6;
+}
+
+@theme inline {
+  --color-obsidian: #061c14;
+  --color-charcoal: #0c291e;
+  --color-gold: #f97316;
+  --color-gold-light: #fb923c;
+  --color-emerald-brand: #16a34a;
+  --color-emerald-light: #4ade80;
+  --color-offwhite: #f4faf6;
+  --font-serif: var(--font-cinzel), var(--font-playfair), Georgia, serif;
+  --font-display: var(--font-playfair), var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #061c14;
+  color: #f4faf6;
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar for Green & Orange theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061c14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #144331;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f97316;
+}
+
+/* Rich text styling for DB-rendered HTML */
+.prose-legal p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+}
+
+.prose-legal p:last-child {
+  margin-bottom: 0;
+}
+
+.prose-legal ul,
+.prose-legal ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.prose-legal ul {
+  list-style-type: disc;
+}
+
+.prose-legal ol {
+  list-style-type: decimal;
+}
+
+.prose-legal li {
+  margin-bottom: 0.35rem;
+}
+
+.prose-legal a {
+  color: #fb923c;
+  text-decoration: underline;
+}
+
+.prose-legal strong,
+.prose-legal b {
+  color: #f4faf6;
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.45s ease-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
