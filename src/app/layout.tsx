@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Brilliant Institute of Professional Studies",
   },
   description:
-    "Brilliant Institute of Professional Studies, Kureri, Badagaon, near Devraj Hospital, Gwalior (MP) — B.Ed., D.Ed., and M.Ed. teacher education programs.",
+    "Brilliant Institute of Professional Studies, Kureri, Badagaon, near Devraj Hospital, Gwalior (MP) — B.Ed. and D.Ed. teacher education programs.",
 };
 
 export default function RootLayout({

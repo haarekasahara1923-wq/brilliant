@@ -78,7 +78,7 @@ export default async function ContactPage({
   const whatsappNumber = settings?.whatsappNumber || "";
   const whatsappHref = whatsappNumber
     ? `https://wa.me/${whatsappNumber.replace(/[^\d]/g, "")}?text=${encodeURIComponent(
-        "Hello Brilliant Institute of Professional Studies, I would like to enquire about B.Ed., D.Ed., or M.Ed. admissions."
+        "Hello Brilliant Institute of Professional Studies, I would like to enquire about B.Ed. or D.Ed. admissions."
       )}`
     : "";
 

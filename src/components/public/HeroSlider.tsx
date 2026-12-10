@@ -50,7 +50,7 @@ export function HeroSlider({ slides }: { slides: HeroSlideItem[] }) {
           aria-hidden="true"
           className="h-full w-full object-cover opacity-20 blur-[2px] scale-105 transition-opacity duration-700"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/92 to-emerald-950/75" />
+        <div className="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/92 to-blue-950/80" />
       </div>
 
       {/* Balanced 2-Column Content */}
@@ -58,9 +58,9 @@ export function HeroSlider({ slides }: { slides: HeroSlideItem[] }) {
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           {/* Left Column: Typography & CTAs */}
           <div className="lg:col-span-7 space-y-6 animate-fade-in">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-950/70 px-3.5 py-1.5 text-xs font-medium uppercase tracking-widest text-gold-light">
+            <div className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-charcoal/85 px-3.5 py-1.5 text-xs font-medium uppercase tracking-widest text-gold-light">
               <GraduationCap className="h-3.5 w-3.5 text-gold" />
-              <span>B.Ed. • D.Ed. • M.Ed. Teacher Education</span>
+              <span>B.Ed. • D.Ed. Teacher Education</span>
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl font-bold leading-tight text-offwhite">
@@ -91,13 +91,13 @@ export function HeroSlider({ slides }: { slides: HeroSlideItem[] }) {
             </div>
 
             {/* Teacher Education Pillars Strip */}
-            <div className="grid grid-cols-3 gap-3 pt-4 border-t border-emerald-500/25 max-w-xl">
+            <div className="grid grid-cols-3 gap-3 pt-4 border-t border-gold/25 max-w-xl">
               <div className="flex items-center gap-2 text-xs text-offwhite/80">
                 <Users className="h-4 w-4 text-gold shrink-0" />
                 <span>Micro-Teaching</span>
               </div>
               <div className="flex items-center gap-2 text-xs text-offwhite/80">
-                <BookOpen className="h-4 w-4 text-emerald-400 shrink-0" />
+                <BookOpen className="h-4 w-4 text-gold-light shrink-0" />
                 <span>Education Library</span>
               </div>
               <div className="flex items-center gap-2 text-xs text-offwhite/80">

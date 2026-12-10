@@ -136,7 +136,7 @@ export default async function HomePage() {
               </p>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
               {courses.map((course) => (
                 <article
                   key={course.id}

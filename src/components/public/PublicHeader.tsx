@@ -31,7 +31,7 @@ interface PublicHeaderProps {
 const NAV_LINKS = [
   { href: "/", label: "Home", icon: Home },
   { href: "/about", label: "About Us", icon: GraduationCap },
-  { href: "/#courses", label: "B.Ed. / D.Ed. / M.Ed.", icon: BookOpen },
+  { href: "/#courses", label: "B.Ed. & D.Ed.", icon: BookOpen },
   { href: "/gallery", label: "Gallery", icon: Images },
   { href: "/contact", label: "Contact Us", icon: Phone },
 ];
@@ -149,7 +149,7 @@ export function PublicHeader({
           />
           <aside className="relative z-10 flex w-80 max-w-[85vw] flex-col bg-charcoal border-r border-gold/30 shadow-2xl animate-slide-in-left">
             {/* Drawer Header */}
-            <div className="flex items-center justify-between border-b border-gold/25 bg-gradient-to-r from-obsidian to-emerald-950 px-4 py-4">
+            <div className="flex items-center justify-between border-b border-gold/25 bg-gradient-to-r from-obsidian to-blue-950 px-4 py-4">
               <div className="flex items-center gap-3 min-w-0">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold/50 bg-charcoal text-gold shadow">
                   <GraduationCap className="h-5 w-5" />
